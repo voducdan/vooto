@@ -153,6 +153,12 @@
     "last_reviewed": "2026-11-17T06:20:43.538Z",
     "reps": 5
   },
+  "books-and-films#release": {
+    "due": "2026-11-30T05:45:21.200396+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "books-and-films#sci-fi-science-fiction": {
     "due": "2026-05-23T05:09:37.204445+00:00",
     "ef": 2.5,
