@@ -1244,12 +1244,12 @@
     "reps": 0
   },
   "free-time#every-so-often-from-time-to-time": {
-    "due": "2026-11-30T18:19:05.149Z",
-    "ef": 2.05,
-    "interval": 47.7144,
+    "due": "2027-01-28T09:12:19.560Z",
+    "ef": 1.9,
+    "interval": 57.2573,
     "last_rating": "hard",
-    "last_reviewed": "2026-10-14T01:10:20.989Z",
-    "reps": 6
+    "last_reviewed": "2026-12-02T03:01:50.568Z",
+    "reps": 7
   },
   "free-time#fast-paced": {
     "due": "2028-04-06T10:49:43.419Z",
