@@ -2204,12 +2204,12 @@
     "reps": 0
   },
   "letter-d#deplete-d-p-it": {
-    "due": "2026-12-06T20:04:52.819Z",
+    "due": "2027-01-26T02:40:07.519Z",
     "ef": 1.9,
-    "interval": 26.2154,
+    "interval": 49.8093,
     "last_rating": "good",
-    "last_reviewed": "2026-11-10T14:54:38.803Z",
-    "reps": 8
+    "last_reviewed": "2026-12-07T07:14:47.455Z",
+    "reps": 9
   },
   "letter-d#desirable": {
     "due": "2026-06-22T03:09:48.710762+00:00",
