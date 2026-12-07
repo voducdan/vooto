@@ -2786,12 +2786,12 @@
     "reps": 5
   },
   "letter-i#impact": {
-    "due": "2026-12-06T03:35:37.130Z",
+    "due": "2026-12-29T03:24:19.290Z",
     "ef": 2.8,
-    "interval": 7.8,
-    "last_rating": "easy",
-    "last_reviewed": "2026-11-28T08:23:37.130Z",
-    "reps": 2
+    "interval": 21.84,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-07T07:14:43.290Z",
+    "reps": 3
   },
   "letter-i#in-jeopardy": {
     "due": "2026-12-04T12:58:59.399Z",
