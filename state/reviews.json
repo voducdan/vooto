@@ -54,12 +54,12 @@
     "reps": 0
   },
   "books-and-films#creepy": {
-    "due": "2026-12-05T01:34:39.422Z",
-    "ef": 2.8,
-    "interval": 7.8,
+    "due": "2027-01-06T01:07:16.560Z",
+    "ef": 2.95,
+    "interval": 29.913,
     "last_rating": "easy",
-    "last_reviewed": "2026-11-27T06:22:39.422Z",
-    "reps": 2
+    "last_reviewed": "2026-12-07T03:12:33.360Z",
+    "reps": 3
   },
   "books-and-films#curious": {
     "due": "2026-05-24T03:06:57.128708+00:00",
