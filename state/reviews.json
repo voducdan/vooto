@@ -2190,10 +2190,12 @@
     "reps": 1
   },
   "letter-d#degradation-d-de-n": {
-    "due": "2026-12-08T09:28:11.245891+00:00",
-    "ef": 2.5,
-    "interval": 0.0,
-    "reps": 0
+    "due": "2026-12-09T18:00:12.634Z",
+    "ef": 2.65,
+    "interval": 1.3,
+    "last_rating": "easy",
+    "last_reviewed": "2026-12-08T10:48:12.634Z",
+    "reps": 1
   },
   "letter-d#depend-on": {
     "due": "2026-07-31T10:06:12.969Z",
