@@ -3462,7 +3462,7 @@
   "letter-r#rivalry-a-v-i": {
     "due": "2026-12-08T21:40:38.734859+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-r#run-into-difficulties-r-n-intu-d-f-k-tiz": {
@@ -3958,12 +3958,12 @@
     "reps": 4
   },
   "letter-v#versatile-v-s-t": {
-    "due": "2026-12-08T17:34:10.677Z",
-    "ef": 2.2,
-    "interval": 28.1107,
-    "last_rating": "good",
-    "last_reviewed": "2026-11-10T14:54:44.469Z",
-    "reps": 6
+    "due": "2027-01-11T20:57:01.176Z",
+    "ef": 2.05,
+    "interval": 33.7328,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-09T03:21:43.800Z",
+    "reps": 7
   },
   "letter-v#viewpoint": {
     "due": "2026-05-25T00:39:49.976011+00:00",
