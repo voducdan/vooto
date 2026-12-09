@@ -429,6 +429,12 @@
     "interval": 0,
     "reps": 0
   },
+  "business#fast-food-chain": {
+    "due": "2026-12-09T09:06:29.939292+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "business#guarantee": {
     "due": "2027-01-13T14:54:38.409Z",
     "ef": 2.8,
@@ -802,6 +808,12 @@
     "last_rating": "good",
     "last_reviewed": "2026-06-06T07:04:59.577Z",
     "reps": 5
+  },
+  "education#to-accumulate": {
+    "due": "2026-12-09T09:06:29.939292+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "education#to-disrupt-lessons": {
     "due": "2027-04-06T23:06:11.031Z",
