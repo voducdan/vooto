@@ -3460,10 +3460,12 @@
     "reps": 0
   },
   "letter-r#rivalry-a-v-i": {
-    "due": "2026-12-08T21:40:38.734859+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-10T03:21:48.004Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-09T03:21:48.004Z",
+    "reps": 1
   },
   "letter-r#run-into-difficulties-r-n-intu-d-f-k-tiz": {
     "due": "2026-11-07T06:58:49.433Z",
