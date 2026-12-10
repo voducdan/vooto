@@ -432,7 +432,7 @@
   "business#fast-food-chain": {
     "due": "2026-12-09T09:06:29.939292+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "business#guarantee": {
@@ -812,7 +812,7 @@
   "education#to-accumulate": {
     "due": "2026-12-09T09:06:29.939292+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "education#to-disrupt-lessons": {
@@ -2196,7 +2196,7 @@
   "letter-c#to-crop-up-tu-krop-p": {
     "due": "2026-12-10T00:30:43.280588+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-d#decorative": {
@@ -2208,12 +2208,12 @@
     "reps": 1
   },
   "letter-d#degradation-d-de-n": {
-    "due": "2026-12-09T18:00:12.634Z",
+    "due": "2026-12-16T00:40:13.038Z",
     "ef": 2.65,
-    "interval": 1.3,
-    "last_rating": "easy",
-    "last_reviewed": "2026-12-08T10:48:12.634Z",
-    "reps": 1
+    "interval": 6,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-10T00:40:13.038Z",
+    "reps": 2
   },
   "letter-d#depend-on": {
     "due": "2026-07-31T10:06:12.969Z",
