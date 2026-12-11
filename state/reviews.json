@@ -2194,12 +2194,12 @@
     "reps": 3
   },
   "letter-c#to-crop-up-tu-krop-p": {
-    "due": "2026-12-11T00:40:17.290Z",
-    "ef": 2.35,
-    "interval": 1,
+    "due": "2026-12-12T19:06:19.833Z",
+    "ef": 2.2,
+    "interval": 1.2,
     "last_rating": "hard",
-    "last_reviewed": "2026-12-10T00:40:17.290Z",
-    "reps": 1
+    "last_reviewed": "2026-12-11T14:18:19.833Z",
+    "reps": 2
   },
   "letter-d#decorative": {
     "due": "2026-06-16T10:44:22.908Z",
