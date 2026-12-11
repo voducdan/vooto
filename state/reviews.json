@@ -3122,12 +3122,12 @@
     "reps": 2
   },
   "letter-m#move-out-of": {
-    "due": "2026-12-10T16:12:48.988Z",
-    "ef": 2.35,
-    "interval": 6,
-    "last_rating": "good",
-    "last_reviewed": "2026-12-04T16:12:48.988Z",
-    "reps": 2
+    "due": "2026-12-18T19:06:15.579Z",
+    "ef": 2.2,
+    "interval": 7.2,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-11T14:18:15.579Z",
+    "reps": 3
   },
   "letter-m#muscular-development": {
     "due": "2026-06-22T00:45:53.710136+00:00",
