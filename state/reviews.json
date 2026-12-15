@@ -2764,10 +2764,12 @@
     "reps": 1
   },
   "letter-h#humane-hju-me-n": {
-    "due": "2026-12-14T20:18:40.822380+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-16T00:42:47.273Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-15T00:42:47.273Z",
+    "reps": 1
   },
   "letter-h#to-have-a-head-for-sth": {
     "due": "2026-06-21T07:38:28.957564+00:00",
