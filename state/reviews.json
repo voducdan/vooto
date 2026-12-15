@@ -1204,12 +1204,12 @@
     "reps": 0
   },
   "food#to-be-dying-of-hunger": {
-    "due": "2026-12-14T19:54:45.893Z",
+    "due": "2027-02-22T22:30:48.893Z",
     "ef": 1.6,
-    "interval": 43.6928,
+    "interval": 69.9085,
     "last_rating": "good",
-    "last_reviewed": "2026-11-01T03:17:07.973Z",
-    "reps": 11
+    "last_reviewed": "2026-12-15T00:42:36.221Z",
+    "reps": 12
   },
   "food#to-be-high-in-fiber": {
     "due": "2026-06-27T12:27:25.937574+00:00",
@@ -1712,7 +1712,7 @@
   "ielts-writing#reach-a-peak": {
     "due": "2026-12-14T03:03:48.458966+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "ielts-writing#sharply": {
@@ -2766,7 +2766,7 @@
   "letter-h#humane-hju-me-n": {
     "due": "2026-12-14T20:18:40.822380+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-h#to-have-a-head-for-sth": {
@@ -2894,7 +2894,7 @@
   "letter-i#intact": {
     "due": "2026-12-14T03:03:48.458966+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-i#intrigue": {
