@@ -980,12 +980,12 @@
     "reps": 9
   },
   "family#conventionally": {
-    "due": "2026-12-16T02:17:29.227Z",
-    "ef": 2.95,
-    "interval": 29.913,
+    "due": "2027-04-16T17:39:34.819Z",
+    "ef": 3.1,
+    "interval": 120.5494,
     "last_rating": "easy",
-    "last_reviewed": "2026-11-16T04:22:46.027Z",
-    "reps": 3
+    "last_reviewed": "2026-12-17T04:28:27.523Z",
+    "reps": 4
   },
   "family#empathize-with": {
     "due": "2027-01-20T23:54:14.678Z",
