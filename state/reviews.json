@@ -2755,6 +2755,12 @@
     "interval": 0,
     "reps": 0
   },
+  "letter-h#huge-number-of-hju-d-n-mb-v": {
+    "due": "2026-12-19T09:49:09.157249+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "letter-h#humane": {
     "due": "2026-06-11T05:35:22.981Z",
     "ef": 2.35,
@@ -3214,6 +3220,12 @@
     "last_rating": "easy",
     "last_reviewed": "2026-06-06T07:05:02.237Z",
     "reps": 3
+  },
+  "letter-n#notable-drawbacks-no-t-b-d-b-ks": {
+    "due": "2026-12-19T09:49:09.157249+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "letter-n#novelist": {
     "due": "2026-11-06T00:02:49.407Z",
