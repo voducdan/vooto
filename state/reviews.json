@@ -569,6 +569,12 @@
     "last_reviewed": "2026-07-27T11:40:01.544Z",
     "reps": 8
   },
+  "description#enormous": {
+    "due": "2026-12-20T03:17:48.411397+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "description#figure": {
     "due": "2027-01-14T04:21:34.288Z",
     "ef": 2.8,
@@ -5024,6 +5030,12 @@
     "last_rating": "easy",
     "last_reviewed": "2026-06-12T07:52:31.492Z",
     "reps": 5
+  },
+  "travel#appealing": {
+    "due": "2026-12-20T03:17:48.411397+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "travel#breathtaking": {
     "due": "2026-08-17T12:31:51.039264+00:00",
