@@ -5179,6 +5179,12 @@
     "interval": 0,
     "reps": 0
   },
+  "travel#spacious": {
+    "due": "2026-12-21T03:39:22.520335+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "travel#tourist": {
     "due": "2026-08-10T04:56:48.562Z",
     "ef": 2.95,
