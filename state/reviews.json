@@ -2636,10 +2636,12 @@
     "reps": 5
   },
   "letter-f#to-fuel-tu-fyu-l": {
-    "due": "2026-12-20T09:52:13.338723+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-23T07:35:49.036Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-22T07:35:49.036Z",
+    "reps": 1
   },
   "letter-g#generally-speaking": {
     "due": "2026-06-21T14:50:29.716860+00:00",
