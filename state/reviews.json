@@ -2030,10 +2030,12 @@
     "reps": 0
   },
   "letter-a#auxiliary-z-li-ri": {
-    "due": "2026-12-20T09:52:13.338723+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-23T07:35:45.054Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-22T07:35:45.054Z",
+    "reps": 1
   },
   "letter-a#availability-ve-b-ti": {
     "due": "2026-09-11T13:59:19.801714+00:00",
