@@ -70,7 +70,7 @@
   "books-and-films#don-t-judge-a-book-by-its-cover": {
     "due": "2026-12-21T11:27:00.976116+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "books-and-films#e-reader": {
@@ -266,7 +266,7 @@
   "buildings#construction": {
     "due": "2026-12-22T05:12:29.592389+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "buildings#construction-site": {
@@ -584,7 +584,7 @@
   "description#enormous": {
     "due": "2026-12-20T03:17:48.411397+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "description#figure": {
@@ -1520,7 +1520,7 @@
   "health#ageing": {
     "due": "2026-12-20T15:30:11.411605+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "health#antioxidant": {
@@ -1544,7 +1544,7 @@
   "health#check-ups": {
     "due": "2026-12-19T15:18:56.015470+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "health#childhood-diseases": {
@@ -2028,7 +2028,7 @@
   "letter-a#auxiliary-z-li-ri": {
     "due": "2026-12-20T09:52:13.338723+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-a#availability-ve-b-ti": {
@@ -2254,7 +2254,7 @@
   "letter-d#decorative-dek-r-tiv": {
     "due": "2026-12-21T11:27:00.976116+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-d#degradation-d-de-n": {
@@ -2632,7 +2632,7 @@
   "letter-f#to-fuel-tu-fyu-l": {
     "due": "2026-12-20T09:52:13.338723+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-g#generally-speaking": {
@@ -2806,7 +2806,7 @@
   "letter-h#huge-number-of-hju-d-n-mb-v": {
     "due": "2026-12-19T09:49:09.157249+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-h#humane": {
@@ -3252,7 +3252,7 @@
   "letter-n#nerve-racking-n-v-k": {
     "due": "2026-12-18T17:15:55.349310+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-n#night-lamp-night-light": {
@@ -3272,7 +3272,7 @@
   "letter-n#notable-drawbacks-no-t-b-d-b-ks": {
     "due": "2026-12-19T09:49:09.157249+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-n#novelist": {
@@ -4082,7 +4082,7 @@
   "letter-v#viewpoint-vju-p-nt": {
     "due": "2026-12-20T15:30:11.411605+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-v#virtually": {
@@ -5076,7 +5076,7 @@
   "travel#appealing": {
     "due": "2026-12-20T03:17:48.411397+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "travel#breathtaking": {
@@ -5200,7 +5200,7 @@
   "travel#spacious": {
     "due": "2026-12-21T03:39:22.520335+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "travel#tourist": {
@@ -5226,12 +5226,12 @@
     "reps": 0
   },
   "urbanisation#diverse": {
-    "due": "2026-12-16T02:44:19.997Z",
-    "ef": 3.1,
-    "interval": 120.5494,
+    "due": "2028-05-14T15:17:08.240Z",
+    "ef": 3.25,
+    "interval": 509.3212,
     "last_rating": "easy",
-    "last_reviewed": "2026-08-17T13:33:12.701Z",
-    "reps": 4
+    "last_reviewed": "2026-12-22T07:34:35.264Z",
+    "reps": 5
   },
   "urbanisation#get-stuck": {
     "due": "2026-06-20T06:42:11.874Z",
@@ -5282,7 +5282,7 @@
   "urbanisation#outskirts": {
     "due": "2026-12-19T15:18:56.015470+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "urbanisation#peak-traffic-hours": {
