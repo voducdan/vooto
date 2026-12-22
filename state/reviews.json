@@ -5218,10 +5218,12 @@
     "reps": 0
   },
   "travel#spacious": {
-    "due": "2026-12-21T03:39:22.520335+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-23T07:36:04.678Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-22T07:36:04.678Z",
+    "reps": 1
   },
   "travel#tourist": {
     "due": "2026-08-10T04:56:48.562Z",
