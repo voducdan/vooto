@@ -281,6 +281,12 @@
     "last_reviewed": "2026-09-03T08:28:57.345Z",
     "reps": 3
   },
+  "buildings#corridor": {
+    "due": "2026-12-22T20:07:35.678269+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "buildings#cramped": {
     "due": "2026-05-25T05:33:12.636410+00:00",
     "ef": 2.5,
@@ -837,6 +843,12 @@
     "due": "2026-12-09T09:06:29.939292+00:00",
     "ef": 2.5,
     "interval": 0,
+    "reps": 0
+  },
+  "education#to-be-poor-at-something": {
+    "due": "2026-12-22T20:07:35.678269+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
     "reps": 0
   },
   "education#to-disrupt-lessons": {
