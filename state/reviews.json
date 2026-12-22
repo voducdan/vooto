@@ -5084,10 +5084,12 @@
     "reps": 5
   },
   "travel#appealing": {
-    "due": "2026-12-20T03:17:48.411397+00:00",
+    "due": "2026-12-23T07:35:40.234Z",
     "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-22T07:35:40.234Z",
+    "reps": 1
   },
   "travel#breathtaking": {
     "due": "2026-08-17T12:31:51.039264+00:00",
