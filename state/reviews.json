@@ -624,12 +624,12 @@
     "reps": 3
   },
   "description#impressive": {
-    "due": "2026-12-16T02:45:25.865Z",
-    "ef": 3.1,
-    "interval": 120.5494,
+    "due": "2028-05-14T15:17:15.709Z",
+    "ef": 3.25,
+    "interval": 509.3212,
     "last_rating": "easy",
-    "last_reviewed": "2026-08-17T13:34:18.569Z",
-    "reps": 4
+    "last_reviewed": "2026-12-22T07:34:42.733Z",
+    "reps": 5
   },
   "description#murky": {
     "due": "2026-08-20T15:07:09.109Z",
