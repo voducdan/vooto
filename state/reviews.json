@@ -3148,12 +3148,12 @@
     "reps": 5
   },
   "letter-m#match": {
-    "due": "2026-12-16T02:47:37.877Z",
-    "ef": 3.1,
-    "interval": 120.5494,
+    "due": "2028-05-14T15:17:31.107Z",
+    "ef": 3.25,
+    "interval": 509.3212,
     "last_rating": "easy",
-    "last_reviewed": "2026-08-17T13:36:30.581Z",
-    "reps": 4
+    "last_reviewed": "2026-12-22T07:34:58.131Z",
+    "reps": 5
   },
   "letter-m#means-a-lot-to-someone": {
     "due": "2026-08-26T06:37:48.513008+00:00",
