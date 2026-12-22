@@ -1610,12 +1610,12 @@
     "reps": 5
   },
   "health#to-provide-someone-with-a-healthy-diet": {
-    "due": "2026-12-16T17:40:00.559Z",
+    "due": "2026-12-29T18:07:21.945Z",
     "ef": 1.75,
-    "interval": 4.2509,
-    "last_rating": "hard",
-    "last_reviewed": "2026-12-12T11:38:44.527Z",
-    "reps": 6
+    "interval": 7.4391,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-22T07:35:05.865Z",
+    "reps": 7
   },
   "health#vulnerable": {
     "due": "2026-06-23T07:14:46.098437+00:00",
