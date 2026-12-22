@@ -5288,10 +5288,12 @@
     "reps": 9
   },
   "urbanisation#outskirts": {
-    "due": "2026-12-19T15:18:56.015470+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-23T07:35:32.797Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-22T07:35:32.797Z",
+    "reps": 1
   },
   "urbanisation#peak-traffic-hours": {
     "due": "2026-06-22T03:09:48.710762+00:00",
