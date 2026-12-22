@@ -2804,10 +2804,12 @@
     "reps": 0
   },
   "letter-h#huge-number-of-hju-d-n-mb-v": {
-    "due": "2026-12-19T09:49:09.157249+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-23T14:47:21.541Z",
+    "ef": 2.65,
+    "interval": 1.3,
+    "last_rating": "easy",
+    "last_reviewed": "2026-12-22T07:35:21.541Z",
+    "reps": 1
   },
   "letter-h#humane": {
     "due": "2026-06-11T05:35:22.981Z",
