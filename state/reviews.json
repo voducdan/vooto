@@ -2154,10 +2154,12 @@
     "reps": 5
   },
   "letter-b#brittle": {
-    "due": "2026-12-23T04:29:30.972783+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-24T07:00:54.735Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-23T07:00:54.735Z",
+    "reps": 1
   },
   "letter-b#to-be-for-the-better": {
     "due": "2027-01-10T19:47:33.328Z",
