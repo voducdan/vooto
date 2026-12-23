@@ -848,10 +848,12 @@
     "reps": 0
   },
   "education#to-be-poor-at-something": {
-    "due": "2026-12-22T20:07:35.678269+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-24T04:04:04.876Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-23T04:04:04.876Z",
+    "reps": 1
   },
   "education#to-disrupt-lessons": {
     "due": "2027-04-06T23:06:11.031Z",
