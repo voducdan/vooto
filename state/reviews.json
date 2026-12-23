@@ -284,7 +284,7 @@
   "buildings#corridor": {
     "due": "2026-12-22T20:07:35.678269+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "buildings#cramped": {
@@ -848,7 +848,7 @@
   "education#to-be-poor-at-something": {
     "due": "2026-12-22T20:07:35.678269+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "education#to-disrupt-lessons": {
@@ -1450,7 +1450,7 @@
   "friends#get-in-touch-with-somebody": {
     "due": "2026-12-22T13:20:36.082011+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "friends#mutual-friend": {
@@ -2588,10 +2588,12 @@
     "reps": 3
   },
   "letter-f#force-f-s": {
-    "due": "2026-12-22T13:20:36.082011+00:00",
+    "due": "2026-12-24T04:03:46.983Z",
     "ef": 2.5,
-    "interval": 0.0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-23T04:03:46.983Z",
+    "reps": 1
   },
   "letter-f#foremost": {
     "due": "2026-08-05T22:31:49.901Z",
