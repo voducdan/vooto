@@ -2156,7 +2156,7 @@
   "letter-b#brittle": {
     "due": "2026-12-23T04:29:30.972783+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-b#to-be-for-the-better": {
@@ -3328,10 +3328,12 @@
     "reps": 3
   },
   "letter-n#nominate-n-m-ne-t": {
-    "due": "2026-12-23T04:29:30.972783+00:00",
+    "due": "2026-12-24T07:00:41.397Z",
     "ef": 2.5,
-    "interval": 0.0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-23T07:00:41.397Z",
+    "reps": 1
   },
   "letter-n#notable-drawbacks-no-t-b-d-b-ks": {
     "due": "2026-12-23T07:35:25.048Z",
