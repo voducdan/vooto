@@ -556,12 +556,12 @@
     "reps": 5
   },
   "description#clingy": {
-    "due": "2026-12-23T05:19:16.284Z",
+    "due": "2027-07-13T14:37:33.836Z",
     "ef": 2.5,
-    "interval": 80.613,
-    "last_rating": "hard",
-    "last_reviewed": "2026-10-03T14:36:33.084Z",
-    "reps": 5
+    "interval": 201.5325,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-24T01:50:45.836Z",
+    "reps": 6
   },
   "description#compact": {
     "due": "2027-01-16T13:07:04.544Z",
