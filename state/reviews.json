@@ -1922,12 +1922,12 @@
     "reps": 0
   },
   "law#offenders": {
-    "due": "2026-12-27T18:22:00.615Z",
-    "ef": 2.2,
-    "interval": 11.232,
+    "due": "2027-01-10T15:50:28.460Z",
+    "ef": 2.05,
+    "interval": 13.4784,
     "last_rating": "hard",
-    "last_reviewed": "2026-12-16T12:47:55.815Z",
-    "reps": 4
+    "last_reviewed": "2026-12-28T04:21:34.700Z",
+    "reps": 5
   },
   "law#solid-evidence": {
     "due": "2027-03-06T06:56:37.379Z",
