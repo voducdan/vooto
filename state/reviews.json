@@ -1207,6 +1207,12 @@
     "interval": 0,
     "reps": 0
   },
+  "food#restrain-one-s-hunger": {
+    "due": "2026-12-28T15:22:53.505039+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "food#ripe": {
     "due": "2026-05-27T14:03:41.266284+00:00",
     "ef": 2.5,
@@ -2788,6 +2794,12 @@
     "last_rating": "good",
     "last_reviewed": "2026-10-12T04:06:18.382Z",
     "reps": 5
+  },
+  "letter-h#hard-wearing-ha-d-w": {
+    "due": "2026-12-28T15:22:53.505039+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "letter-h#haunt": {
     "due": "2026-05-24T12:23:35.966485+00:00",
