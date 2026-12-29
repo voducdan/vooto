@@ -1193,6 +1193,12 @@
     "interval": 0,
     "reps": 0
   },
+  "food#mouth-watering": {
+    "due": "2026-12-29T05:38:25.018860+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "food#nutritious": {
     "due": "2027-06-15T22:14:57.662Z",
     "ef": 2.8,
