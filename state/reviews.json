@@ -2798,10 +2798,12 @@
     "reps": 5
   },
   "letter-h#hard-wearing-ha-d-w": {
-    "due": "2026-12-28T15:22:53.505039+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2026-12-30T02:46:16.117Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2026-12-29T02:46:16.117Z",
+    "reps": 1
   },
   "letter-h#haunt": {
     "due": "2026-05-24T12:23:35.966485+00:00",
