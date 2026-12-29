@@ -767,6 +767,12 @@
     "last_reviewed": "2026-08-03T07:25:56.845Z",
     "reps": 4
   },
+  "education#internship": {
+    "due": "2026-12-29T14:25:00.895973+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "education#keep-track-of": {
     "due": "2026-05-27T13:43:06.236454+00:00",
     "ef": 2.5,
@@ -1330,6 +1336,12 @@
     "last_rating": "easy",
     "last_reviewed": "2026-11-14T03:07:10.443Z",
     "reps": 5
+  },
+  "free-time#flexible": {
+    "due": "2026-12-29T14:25:00.895973+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "free-time#frequently": {
     "due": "2026-09-03T00:08:55.211Z",
