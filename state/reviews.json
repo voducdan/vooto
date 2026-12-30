@@ -768,10 +768,12 @@
     "reps": 4
   },
   "education#internship": {
-    "due": "2026-12-29T14:25:00.895973+00:00",
+    "due": "2026-12-31T07:17:38.605Z",
     "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-30T07:17:38.605Z",
+    "reps": 1
   },
   "education#keep-track-of": {
     "due": "2026-05-27T13:43:06.236454+00:00",
