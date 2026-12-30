@@ -1338,10 +1338,12 @@
     "reps": 5
   },
   "free-time#flexible": {
-    "due": "2026-12-29T14:25:00.895973+00:00",
+    "due": "2026-12-31T07:17:35.029Z",
     "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-30T07:17:35.029Z",
+    "reps": 1
   },
   "free-time#frequently": {
     "due": "2026-09-03T00:08:55.211Z",
