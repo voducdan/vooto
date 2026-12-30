@@ -770,7 +770,7 @@
   "education#internship": {
     "due": "2026-12-29T14:25:00.895973+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "education#keep-track-of": {
@@ -1202,7 +1202,7 @@
   "food#mouth-watering": {
     "due": "2026-12-29T05:38:25.018860+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "food#nutritious": {
@@ -1340,7 +1340,7 @@
   "free-time#flexible": {
     "due": "2026-12-29T14:25:00.895973+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "free-time#frequently": {
@@ -3378,12 +3378,12 @@
     "reps": 1
   },
   "letter-n#notable-drawbacks-no-t-b-d-b-ks": {
-    "due": "2026-12-30T01:50:54.123Z",
+    "due": "2027-01-14T07:17:27.510Z",
     "ef": 2.5,
-    "interval": 6,
+    "interval": 15,
     "last_rating": "good",
-    "last_reviewed": "2026-12-24T01:50:54.123Z",
-    "reps": 2
+    "last_reviewed": "2026-12-30T07:17:27.510Z",
+    "reps": 3
   },
   "letter-n#novelist": {
     "due": "2026-11-06T00:02:49.407Z",
