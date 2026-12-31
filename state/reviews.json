@@ -5486,12 +5486,12 @@
     "reps": 2
   },
   "work#make-an-honest-living": {
-    "due": "2026-12-30T13:37:02.845Z",
+    "due": "2027-01-21T18:34:15.259Z",
     "ef": 1.3,
-    "interval": 18.0822,
+    "interval": 21.6986,
     "last_rating": "hard",
-    "last_reviewed": "2026-12-12T11:38:40.765Z",
-    "reps": 16
+    "last_reviewed": "2026-12-31T01:48:12.763Z",
+    "reps": 17
   },
   "work#make-ends-meet": {
     "due": "2027-01-22T06:14:15.970Z",
