@@ -4918,12 +4918,12 @@
     "reps": 4
   },
   "time#ancient": {
-    "due": "2026-12-30T20:11:59.114Z",
+    "due": "2027-07-29T22:12:03.919Z",
     "ef": 2.8,
-    "interval": 75.2388,
-    "last_rating": "easy",
-    "last_reviewed": "2026-10-16T14:28:06.794Z",
-    "reps": 4
+    "interval": 210.6686,
+    "last_rating": "good",
+    "last_reviewed": "2026-12-31T06:09:13.423Z",
+    "reps": 5
   },
   "time#annually": {
     "due": "2027-04-16T17:39:30.728Z",
