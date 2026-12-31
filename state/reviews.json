@@ -1431,6 +1431,12 @@
     "interval": 0,
     "reps": 0
   },
+  "friends#best-friend": {
+    "due": "2026-12-31T20:45:42.281156+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "friends#care-about": {
     "due": "2026-09-03T09:55:53.569Z",
     "ef": 2.95,
@@ -2354,6 +2360,12 @@
     "last_rating": "easy",
     "last_reviewed": "2026-07-23T14:54:12.969Z",
     "reps": 2
+  },
+  "letter-d#dependence-on-d-p-nd-ns-n": {
+    "due": "2026-12-31T20:45:42.281156+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "letter-d#deplete": {
     "due": "2026-06-25T09:06:37.443322+00:00",
