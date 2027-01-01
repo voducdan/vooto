@@ -1340,12 +1340,12 @@
     "reps": 5
   },
   "free-time#flexible": {
-    "due": "2026-12-31T07:17:35.029Z",
+    "due": "2027-01-07T10:21:30.758Z",
     "ef": 2.5,
-    "interval": 1,
+    "interval": 6,
     "last_rating": "good",
-    "last_reviewed": "2026-12-30T07:17:35.029Z",
-    "reps": 1
+    "last_reviewed": "2027-01-01T10:21:30.758Z",
+    "reps": 2
   },
   "free-time#frequently": {
     "due": "2026-09-03T00:08:55.211Z",
@@ -1434,7 +1434,7 @@
   "friends#best-friend": {
     "due": "2026-12-31T20:45:42.281156+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "friends#care-about": {
@@ -2364,7 +2364,7 @@
   "letter-d#dependence-on-d-p-nd-ns-n": {
     "due": "2026-12-31T20:45:42.281156+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-d#deplete": {
@@ -3214,7 +3214,7 @@
   "letter-l#to-long-for": {
     "due": "2027-01-01T04:59:16.118784+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "letter-l#to-lose-track-of-something": {
@@ -5372,7 +5372,7 @@
   "urbanisation#a-passer-by": {
     "due": "2027-01-01T04:59:16.118784+00:00",
     "ef": 2.5,
-    "interval": 0.0,
+    "interval": 0,
     "reps": 0
   },
   "urbanisation#crowded": {
