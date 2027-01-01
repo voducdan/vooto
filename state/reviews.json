@@ -3216,10 +3216,12 @@
     "reps": 0
   },
   "letter-l#to-long-for": {
-    "due": "2027-01-01T04:59:16.118784+00:00",
+    "due": "2027-01-02T10:21:47.099Z",
     "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "interval": 1,
+    "last_rating": "good",
+    "last_reviewed": "2027-01-01T10:21:47.099Z",
+    "reps": 1
   },
   "letter-l#to-lose-track-of-something": {
     "due": "2026-06-30T05:23:29.751872+00:00",
