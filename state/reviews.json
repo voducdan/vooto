@@ -5376,10 +5376,12 @@
     "reps": 5
   },
   "urbanisation#a-passer-by": {
-    "due": "2027-01-01T04:59:16.118784+00:00",
-    "ef": 2.5,
-    "interval": 0,
-    "reps": 0
+    "due": "2027-01-02T10:21:50.878Z",
+    "ef": 2.35,
+    "interval": 1,
+    "last_rating": "hard",
+    "last_reviewed": "2027-01-01T10:21:50.878Z",
+    "reps": 1
   },
   "urbanisation#crowded": {
     "due": "2026-05-25T00:39:49.976011+00:00",
