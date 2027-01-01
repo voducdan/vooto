@@ -3211,6 +3211,12 @@
     "interval": 0,
     "reps": 0
   },
+  "letter-l#to-long-for": {
+    "due": "2027-01-01T04:59:16.118784+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
+  },
   "letter-l#to-lose-track-of-something": {
     "due": "2026-06-30T05:23:29.751872+00:00",
     "ef": 2.5,
@@ -5362,6 +5368,12 @@
     "last_rating": "easy",
     "last_reviewed": "2026-09-19T09:43:31.225Z",
     "reps": 5
+  },
+  "urbanisation#a-passer-by": {
+    "due": "2027-01-01T04:59:16.118784+00:00",
+    "ef": 2.5,
+    "interval": 0.0,
+    "reps": 0
   },
   "urbanisation#crowded": {
     "due": "2026-05-25T00:39:49.976011+00:00",
